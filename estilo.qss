@@ -1,0 +1,43 @@
+QMainWindow {
+    background-color: #f6f6f6;
+    color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+QLabel {
+    color: #645f40;
+    font-size: 13px;
+}
+
+QLabel#lbl_titulo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #94255a;
+}
+
+QLabel#lbl_caratula {
+    background-color: #f5fad8;
+    border: 1px solid #b3b79c;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton {
+    background-color: #ffe2e2;
+    color: #a57878;
+    border: 1px solid #d6a7a7;
+    border-radius: 5px;
+    padding: 4px 8px;
+}
+
+QPushButton:hover {
+    background-color: #a57878;
+}
+
+QListWidget, QLineEdit {
+    background-color: #e5a992;
+    color: #9b5c43;
+    border: 1px solid #d49379;
+    border-radius: 5px;
+}
